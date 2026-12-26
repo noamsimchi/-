@@ -1,0 +1,20 @@
+{
+  "name": "ivr-api-server",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Hebrew Gemini IVR assistant for Yemot Hamashiach",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/gemini.js && node --check src/conversation.js && node --check src/text-to-speech.js && node --check src/yemot.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^6.2.0",
+    "@google/genai": "^1.30.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "pg": "^8.16.3"
+  }
+}
